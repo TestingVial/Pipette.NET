@@ -169,7 +169,7 @@ For the fixture project in `tests/Fixtures/SampleTests` (excerpt of `pipette tes
   comes from a compiled assembly instead of source), Pipette uses the vial type's name (e.g. `CartVial`) and warns.
 - **Custom attributes from compiled packages are skipped.** The test type of a custom attribute is read from its constructor's
   source; attributes that come from a NuGet package or a DLL reference (rather than a project in the workspace) are skipped with a
-  warning. The built-in `UnitTestVial` and `IntegrationTestVial` are always recognized.
+  warning. The built-in `UnitTestVial`, `IntegrationTestVial` and `EndToEndTestVial` are always recognized.
 - **Only the first target framework is analyzed** for multi-targeted projects.
 
 ## Building and testing this repository
@@ -191,4 +191,4 @@ The SDK version is pinned by `global.json` (.NET 10), and tests run on Microsoft
 - `tests/Fixtures`: `SampleTests` (an xUnit project covering generic, string, class-level, multiple-per-method, custom
   `performance` and `e2e` attributes, and missing descriptions on a method and a class) and `NonTestLibrary` (a plain library that must be discarded).
   They are isolated from the repository's `Directory.Build.props` and are not part of `Pipette.NET.slnx`.
-- `docs/testingvial-api.md`: the TestingVial.NET 1.0.1 API that the analysis relies on.
+- `docs/testingvial-api.md`: the TestingVial.NET 1.2.0 API that the analysis relies on.
