@@ -191,4 +191,4 @@ The SDK version is pinned by `global.json` (.NET 10), and tests run on Microsoft
 - `tests/Fixtures`: `SampleTests` (an xUnit project covering generic, string, class-level, multiple-per-method, custom
   `performance` and `e2e` attributes, and missing descriptions on a method and a class) and `NonTestLibrary` (a plain library that must be discarded).
   They are isolated from the repository's `Directory.Build.props` and are not part of `Pipette.NET.slnx`.
-- `docs/testingvial-api.md`: the TestingVial.NET 1.0.1 API that the analysis relies on.
+- `docs/testingvial-api.md`: the TestingVial.NET 1.2.0 API that the analysis relies on.

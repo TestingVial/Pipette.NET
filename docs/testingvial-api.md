@@ -1,7 +1,7 @@
-# TestingVial.NET 1.1.0 public API
+# TestingVial.NET 1.2.0 public API
 
-From the TestingVial.NET 1.1.0 sources (the nupkg ships net8.0, net9.0 and net10.0, no dependencies, plus the `TV0001` analyzer).
-`AssemblyVersion` is `<major>.0.0.0` (1.0.0.0 for every 1.x; 1.0.1 had 0.0.1.0) — match by type name, never by assembly version.
+From the TestingVial.NET 1.2.0 package (the nupkg ships net8.0, net9.0, net10.0 and net11.0, no dependencies, plus the `TV0001` analyzer).
+Its `AssemblyVersion` is `1.0.0.0` — match by type name, never by assembly version.
 
 Everything lives in a single namespace: **`TestingVial.NET`**.
 
